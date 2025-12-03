@@ -1,0 +1,53 @@
+/* container */
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 0 16px;
+  font-family: 'Arial', sans-serif;
+}
+
+/* عنوان */
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* الرسائل */
+.loading, .error {
+  text-align: center;
+  font-size: 18px;
+  color: #555;
+}
+
+/* grid layout للمنتجات */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 16px;
+}
+
+/* كل كارت */
+.card {
+  background-color: #f8f8f8;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 20px;
+  color: #222;
+}
+
+.card p {
+  color: #555;
+  font-size: 16px;
+}
